@@ -30,7 +30,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
 RUN npm install -g npm@latest
 
 # --- 3. Install go-judge (auto-detect architecture) ---
-ARG GO_JUDGE_VERSION=v1.11.1
+ARG GO_JUDGE_VERSION=v1.11.3
 RUN set -eux; \
   arch="$(uname -m)"; \
   case "$arch" in \
